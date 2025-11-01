@@ -3,7 +3,7 @@
 ![banner](/public/figma.png)
 
 ## 📌 Overview
-### by Chritiana, Owode and Osinachukwu Nnanna
+### by Akpala Christiana, Abass Owode and Osinachukwu Nnanna
 
 **JobHive** is a responsive Single Page Application (SPA) designed to help users browse, filter, and explore job opportunities with ease. It includes:
 
